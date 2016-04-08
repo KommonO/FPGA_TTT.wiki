@@ -1,0 +1,1 @@
+Welcome to the Tic-Tac-Toe Wiki! This wiki will explain the details that came with designing, writing, and synthesizing a Tic-Tac-Toe design onto a Spartan 3E Starter Board for my Rapid Prototyping with FPGAs Course. This wiki was started on April 7th, 2016 and will continue to be updated until the project is completed. 
